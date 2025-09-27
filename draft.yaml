@@ -1,0 +1,4 @@
+models:
+  Partner:
+    name: text
+    logo: text
